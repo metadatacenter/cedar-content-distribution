@@ -1,6 +1,6 @@
 {
   "name": "cedar-content-distribution",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publishConfig": {
     "registry": "https://nexus.bmir.stanford.edu/repository/npm-cedar/"
   },
@@ -17,6 +17,7 @@
     "@angular/build": "22.3.0",
     "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "^22.3.0",
+    "chokidar": "^6.0.0",
     "typescript": "~6.0.3"
   },
   "allowScripts": {
