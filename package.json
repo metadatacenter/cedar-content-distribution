@@ -1,6 +1,6 @@
 {
   "name": "cedar-content-distribution",
-  "version": "3.0.11-SNAPSHOT",
+  "version": "3.0.11",
   "publishConfig": {
     "registry": "https://nexus.bmir.stanford.edu/repository/npm-cedar/"
   },
